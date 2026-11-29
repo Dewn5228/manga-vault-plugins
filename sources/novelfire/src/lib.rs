@@ -231,10 +231,25 @@ fn chapter_links(body: &str) -> Vec<Chapter> {
 		let Some(href) = html::attr(&element, "href") else {
 			continue;
 		};
-		let title = html::text(&element);
-		if title.is_empty() {
-			continue;
-		}
+		let name = html::find(&element.html, ".chapter-title")
+			.first()
+			.map(|node| html::text(node))
+			.or_else(|| html::attr(&element, "title"))
+			.unwrap_or_default();
+		let number = html::find(&element.html, ".chapter-no")
+			.first()
+			.map(|node| html::text(node))
+			.unwrap_or_default();
+		let title = match (number.trim(), name.trim()) {
+			("", "") => continue,
+			("", name) => name.to_owned(),
+			(number, "") => format!("Chapter {number}"),
+			(number, name) => format!("Chapter {number}: {name}"),
+		};
+		let date = html::find(&element.html, "time")
+			.first()
+			.and_then(|node| html::attr(node, "datetime"))
+			.map(|raw| raw.trim().replacen(' ', "T", 1) + "Z");
 		chapters.push(Chapter {
 			title,
 			url: if href.starts_with("http") {
@@ -242,7 +257,7 @@ fn chapter_links(body: &str) -> Vec<Chapter> {
 			} else {
 				format!("{BASE}{href}")
 			},
-			date: None,
+			date,
 			scanlation_group: None,
 		});
 	}
