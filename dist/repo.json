@@ -6,7 +6,7 @@
       "id": "freewebnovel",
       "min_app_version": null,
       "plugin_api": "1",
-      "sha256": "00b086374148016d06ff6e256bedc59f8c4e1399fedd33083396784a898aae4e",
+      "sha256": "82bd7a66faff59c47c8543ab9352f801e35e77dd9c5f1d0d15218dced9a79a1e",
       "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/freewebnovel-1.0.3.mvplug",
       "version": "1.0.3"
     },
@@ -15,7 +15,7 @@
       "id": "hari_manga",
       "min_app_version": null,
       "plugin_api": "1",
-      "sha256": "973671c2f88a014910e4596bcedd14d9f9b3924e31948d56d832349f8f400a14",
+      "sha256": "60d0d3cabc57e2d60873caf854c881f6a86b097ddca65fd5a2fc7193459d6a88",
       "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/hari_manga-1.0.3.mvplug",
       "version": "1.0.3"
     },
@@ -24,7 +24,7 @@
       "id": "manga_dex",
       "min_app_version": null,
       "plugin_api": "1",
-      "sha256": "0431e3e629940c3b2759a7e8f79a34137a766a57eb4ec38ed2e70ffba4dddc18",
+      "sha256": "cb9bfa8fa6c0d0483d61f76960342eb6927b689a2d2f86ba4f6d46d35c8a6753",
       "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/manga_dex-1.0.0.mvplug",
       "version": "1.0.0"
     },
@@ -42,7 +42,7 @@
       "id": "mangabuddy",
       "min_app_version": null,
       "plugin_api": "1",
-      "sha256": "c810e74e75eff627b724c1951ffb8bda0a1b3fd7de80fb3e4765470775a5c172",
+      "sha256": "0765ab0beffe14d04a5f031ddb9ac2e3bbdb8070597024aef687ca8fce2b806e",
       "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/mangabuddy-1.0.3.mvplug",
       "version": "1.0.3"
     },
@@ -51,7 +51,7 @@
       "id": "mangakakalot",
       "min_app_version": null,
       "plugin_api": "1",
-      "sha256": "4fb7a06546818c9f1b6dda015fb10f4fbcd01b85f8359d409638100463d5361e",
+      "sha256": "1c9b00499195a0ff7e65be309cf82575e2aaa5638bba29dc428e013a66d6001a",
       "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/mangakakalot-1.0.2.mvplug",
       "version": "1.0.2"
     },
@@ -60,7 +60,7 @@
       "id": "mangaread_org",
       "min_app_version": null,
       "plugin_api": "1",
-      "sha256": "b835354a9065b9cebf4df3b2bc0052bbae4fa4585a7a8a76b5ec67a9949e378b",
+      "sha256": "04cd2d6dd09698faa40c1e5cb644eacf61a6542cf7da35d96dfbdc42498636ee",
       "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/mangaread_org-1.0.1.mvplug",
       "version": "1.0.1"
     },
@@ -69,7 +69,7 @@
       "id": "natomanga",
       "min_app_version": null,
       "plugin_api": "1",
-      "sha256": "e3d801e69c9b74693e6bb42cd49bd73250e78c406d512a768573967afaf85e3e",
+      "sha256": "2b50b96b1e0fd4ee8ed4414293f05d56ffddc6ac54518594d9730b89b1865b94",
       "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/natomanga-1.0.2.mvplug",
       "version": "1.0.2"
     },
@@ -78,16 +78,16 @@
       "id": "novelfire",
       "min_app_version": null,
       "plugin_api": "1",
-      "sha256": "1db6ea02c4cef341072f971c1fd294a008a73eb5255c5748bf0a8da85533fba6",
-      "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/novelfire-1.0.2.mvplug",
-      "version": "1.0.2"
+      "sha256": "f56d630b4ec397b977fd4f70159f73a2dbad20e576ecc1f2d291900f143d434d",
+      "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/novelfire-1.0.3.mvplug",
+      "version": "1.0.3"
     },
     {
       "backend": "wasm",
       "id": "novelphoenix",
       "min_app_version": null,
       "plugin_api": "1",
-      "sha256": "b8b093241605aef7cf5a99d0963eb44ed2b74daebc32f55279330e22bb53793b",
+      "sha256": "56bf8c39c584c10a4ee9a6ec03337f20b61e076cf9581eb305870f05eb147a11",
       "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/novelphoenix-1.0.2.mvplug",
       "version": "1.0.2"
     },
@@ -96,7 +96,7 @@
       "id": "readernovel",
       "min_app_version": null,
       "plugin_api": "1",
-      "sha256": "853c6e1b6fb4329cc46192be0a3157acfff18584c28ff1c191da65cc4a3443a6",
+      "sha256": "53cd45e51964aa7e9cbffe716daf273889f47d51ac920dd75be32d42e890ae72",
       "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/readernovel-1.0.2.mvplug",
       "version": "1.0.2"
     },
@@ -105,7 +105,7 @@
       "id": "royal_road",
       "min_app_version": null,
       "plugin_api": "1",
-      "sha256": "dcd974942698ebff2b10156a1c74c1b42d330dd403982a86d2497ebde321c0d3",
+      "sha256": "9137256b5363890f9cadb388bfd18c2a71650d2ec83eb266f9e6a281c5f908bc",
       "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/royal_road-1.0.0.mvplug",
       "version": "1.0.0"
     },
@@ -114,7 +114,7 @@
       "id": "wtr_lab",
       "min_app_version": null,
       "plugin_api": "1",
-      "sha256": "dca70ea454fa53b5f422e89d1a59d688e7dd9dada534024953ef3488ba067b04",
+      "sha256": "1004436f9f387f9081ea0b13bc05e7d2f917e9d5e1a34021916627ce4e357828",
       "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/wtr_lab-1.0.1.mvplug",
       "version": "1.0.1"
     },
@@ -123,10 +123,10 @@
       "id": "wuxia_box",
       "min_app_version": null,
       "plugin_api": "1",
-      "sha256": "485103ec40f6ae2049fa5683e18b5421927850e49d865c8bc7913937771ddaa6",
+      "sha256": "80b73987c81b062909ec355208bf4f1cecaeaf270d4a370e4fb53c84a6f61c26",
       "url": "https://github.com/Dewn5228/manga-vault-plugins/releases/download/latest/wuxia_box-1.0.0.mvplug",
       "version": "1.0.0"
     }
   ],
-  "updated_at": "2026-10-11T17:15:24.508569436+00:00"
+  "updated_at": "2026-11-29T17:09:13.727925062+00:00"
 }
